@@ -1,4 +1,4 @@
-# DataCo Supply Chain Dashboard: Why Are 57% of Orders Delivered Late?
+# DataCo Supply Chain Dashboard: Late Deliveries and Profitability Analysis
 
 A Power BI project on 180K order lines from DataCo's supply chain. I cleaned the raw CSV in Power Query, rebuilt it as a star schema, and wrote DAX measures to find out where deliveries go wrong and which products actually make money.
 
